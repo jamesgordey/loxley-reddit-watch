@@ -1412,6 +1412,14 @@
     "fetch 1xun8ym: /posts/ids {'ids': '1xun8ym'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
     "fetch 1xvgsq3: /posts/ids {'ids': '1xvgsq3'}: 429 {\"data\":null,\"error\":\"Too many requests\"}"
    ]
+  },
+  {
+   "run": "2026-11-28",
+   "threads_checked": 19,
+   "files": 0,
+   "errors": [
+    "search r/chicagoapartments 'electric bill': /posts/search {'subreddit': 'chicagoapartments', 'title': 'electric bill', 'after': '2026-11-21', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"err"
+   ]
   }
  ]
 }
