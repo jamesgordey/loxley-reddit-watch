@@ -1420,6 +1420,12 @@
    "errors": [
     "search r/chicagoapartments 'electric bill': /posts/search {'subreddit': 'chicagoapartments', 'title': 'electric bill', 'after': '2026-11-21', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"err"
    ]
+  },
+  {
+   "run": "2026-11-29",
+   "threads_checked": 19,
+   "files": 0,
+   "errors": []
   }
  ]
 }
