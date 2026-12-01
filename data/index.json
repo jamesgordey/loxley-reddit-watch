@@ -863,6 +863,24 @@
    "new_thread": false,
    "comments": 1,
    "fresh": false
+  },
+  {
+   "file": "data/runs/2026-12-01/1y3k1o3.json",
+   "run": "2026-12-01",
+   "thread_id": "1y3k1o3",
+   "title": "1 Bedroom Lakeview Sublet Available | Available 12/1 $1795",
+   "new_thread": false,
+   "comments": 3,
+   "fresh": false
+  },
+  {
+   "file": "data/runs/2026-12-01/1y92h85.json",
+   "run": "2026-12-01",
+   "thread_id": "1y92h85",
+   "title": "River north power outage - does anyone have info?",
+   "new_thread": true,
+   "comments": 15,
+   "fresh": true
   }
  ],
  "runs": [
@@ -1426,6 +1444,19 @@
    "threads_checked": 19,
    "files": 0,
    "errors": []
+  },
+  {
+   "run": "2026-12-01",
+   "threads_checked": 19,
+   "files": 2,
+   "errors": [
+    "search r/chicago 'comed': /posts/search {'subreddit': 'chicago', 'title': 'comed', 'after': '2026-11-24', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Timeout. Mayb",
+    "search r/evanston 'electric bill': /posts/search {'subreddit': 'evanston', 'title': 'electric bill', 'after': '2026-11-24', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Time",
+    "search r/Naperville 'electric bill': /posts/search {'subreddit': 'Naperville', 'title': 'electric bill', 'after': '2026-11-24', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Ti",
+    "fetch 1xrhawv: /posts/ids {'ids': '1xrhawv'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
+    "fetch 1xun8ym: /posts/ids {'ids': '1xun8ym'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
+    "fetch 1xvgsq3: /posts/ids {'ids': '1xvgsq3'}: 429 {\"data\":null,\"error\":\"Too many requests\"}"
+   ]
   }
  ]
 }
