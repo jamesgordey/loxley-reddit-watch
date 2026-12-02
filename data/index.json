@@ -881,6 +881,33 @@
    "new_thread": true,
    "comments": 15,
    "fresh": true
+  },
+  {
+   "file": "data/runs/2026-12-02/1y8w3lk.json",
+   "run": "2026-12-02",
+   "thread_id": "1y8w3lk",
+   "title": "[Sublet] River North studio at Wolf Point West | Feb to Sept 14, 2027 | $2,315 + $120 utilities",
+   "new_thread": true,
+   "comments": 0,
+   "fresh": true
+  },
+  {
+   "file": "data/runs/2026-12-02/1y8xssw.json",
+   "run": "2026-12-02",
+   "thread_id": "1y8xssw",
+   "title": "Room Available for Sublease in South Loop, Chicago \u2014 January 2nd through August 9th",
+   "new_thread": true,
+   "comments": 0,
+   "fresh": true
+  },
+  {
+   "file": "data/runs/2026-12-02/1y92h85.json",
+   "run": "2026-12-02",
+   "thread_id": "1y92h85",
+   "title": "River north power outage - does anyone have info?",
+   "new_thread": false,
+   "comments": 4,
+   "fresh": true
   }
  ],
  "runs": [
@@ -1456,6 +1483,15 @@
     "fetch 1xrhawv: /posts/ids {'ids': '1xrhawv'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
     "fetch 1xun8ym: /posts/ids {'ids': '1xun8ym'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
     "fetch 1xvgsq3: /posts/ids {'ids': '1xvgsq3'}: 429 {\"data\":null,\"error\":\"Too many requests\"}"
+   ]
+  },
+  {
+   "run": "2026-12-02",
+   "threads_checked": 20,
+   "files": 3,
+   "errors": [
+    "search r/evanston 'electric bill': /posts/search {'subreddit': 'evanston', 'title': 'electric bill', 'after': '2026-11-25', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Time",
+    "search r/illinois 'comed': /posts/search {'subreddit': 'illinois', 'title': 'comed', 'after': '2026-11-25', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Timeout. May"
    ]
   }
  ]
