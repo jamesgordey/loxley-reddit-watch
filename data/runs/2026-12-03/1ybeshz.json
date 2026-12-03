@@ -1,0 +1,19 @@
+{
+ "thread": {
+  "id": "1ybeshz",
+  "title": "Fellow Tesla owner here \u2013 I built an app to automate charging based on ComEd hourly electricity prices",
+  "subreddit": "Naperville",
+  "author": "VoltEdgeSystem",
+  "date": "2026-12-02",
+  "age_days": 0.6,
+  "score": 0,
+  "num_comments": 0,
+  "closed": false,
+  "flair": "",
+  "selftext": "&#x200B;\n\nI'm a Tesla owner with two Teslas. Like many Tesla owners, I wanted to take advantage of cheaper electricity rates when charging at home.\n\nI couldn't find a solution that worked the way I wanted, so I decided to build one for myself.\n\nThat's how VoltEdgeSystem was born.\n\nI originally developed this web app for my own use. After getting it working the way I wanted, I decided to make it available to other Tesla owners who might find it useful.\n\nWhat does it do?\n\n\\- Monitors ComEd hourly electricity prices.\n\n\\- Automatically starts and stops Tesla charging based on configured price limits.\n\n\\- Lets you control your charging preferences.\n\n\\- Provides vehicle and charging information.\n\nI'm now opening it up to other eligible ComEd customers in Illinois.\n\n\ud83c\udf81 14-day free trial\n\n\ud83c\udf10 https://voltedgesystem.com\n\n\ud83d\udcf1 Android app: https://play.google.com/store/apps/details?id=com.voltedgesystem.voltedge\n\nI'm genuinely interested in hearing from other Tesla owners. What features would you like to see in an app like this?\n\nFull disclosure: I'm the person who developed VoltEdgeSystem.",
+  "link": "https://www.reddit.com/r/Naperville/comments/1ybeshz/fellow_tesla_owner_here_i_built_an_app_to/"
+ },
+ "new_thread": true,
+ "new_comment_count": 0,
+ "comments": []
+}

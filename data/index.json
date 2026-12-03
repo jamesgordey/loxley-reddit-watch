@@ -908,6 +908,33 @@
    "new_thread": false,
    "comments": 4,
    "fresh": true
+  },
+  {
+   "file": "data/runs/2026-12-03/1ybemge.json",
+   "run": "2026-12-03",
+   "thread_id": "1ybemge",
+   "title": "Fellow Tesla owner here \u2013 I built an app to automate charging based on ComEd hourly electricity prices",
+   "new_thread": true,
+   "comments": 0,
+   "fresh": true
+  },
+  {
+   "file": "data/runs/2026-12-03/1ybeqdp.json",
+   "run": "2026-12-03",
+   "thread_id": "1ybeqdp",
+   "title": "Fellow Tesla owner here \u2013 I built an app to automate charging based on ComEd hourly electricity prices",
+   "new_thread": true,
+   "comments": 0,
+   "fresh": true
+  },
+  {
+   "file": "data/runs/2026-12-03/1ybeshz.json",
+   "run": "2026-12-03",
+   "thread_id": "1ybeshz",
+   "title": "Fellow Tesla owner here \u2013 I built an app to automate charging based on ComEd hourly electricity prices",
+   "new_thread": true,
+   "comments": 0,
+   "fresh": true
   }
  ],
  "runs": [
@@ -1492,6 +1519,14 @@
    "errors": [
     "search r/evanston 'electric bill': /posts/search {'subreddit': 'evanston', 'title': 'electric bill', 'after': '2026-11-25', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Time",
     "search r/illinois 'comed': /posts/search {'subreddit': 'illinois', 'title': 'comed', 'after': '2026-11-25', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Timeout. May"
+   ]
+  },
+  {
+   "run": "2026-12-03",
+   "threads_checked": 23,
+   "files": 3,
+   "errors": [
+    "search r/oakpark 'comed': /posts/search {'subreddit': 'oakpark', 'title': 'comed', 'after': '2026-11-26', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Timeout. Mayb"
    ]
   }
  ]
