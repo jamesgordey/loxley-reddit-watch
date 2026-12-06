@@ -935,21 +935,18 @@
    "new_thread": true,
    "comments": 0,
    "fresh": true
+  },
+  {
+   "file": "data/runs/2026-12-06/1yeiy2w.json",
+   "run": "2026-12-06",
+   "thread_id": "1yeiy2w",
+   "title": "Illinois Tesla owners on ComEd Hourly Pricing \u2014 how do you decide when to charge?",
+   "new_thread": true,
+   "comments": 0,
+   "fresh": true
   }
  ],
  "runs": [
-  {
-   "run": "2026-10-06",
-   "threads_checked": 10,
-   "files": 3,
-   "errors": [
-    "search r/ChicagoSuburbs 'electric bill': /posts/search {'subreddit': 'ChicagoSuburbs', 'title': 'electric bill', 'after': '2026-09-29', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\"",
-    "search r/chicagoapartments 'comed': /posts/search {'subreddit': 'chicagoapartments', 'title': 'comed', 'after': '2026-09-29', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Tim",
-    "search r/chicagoapartments 'electric bill': /posts/search {'subreddit': 'chicagoapartments', 'title': 'electric bill', 'after': '2026-09-29', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"err",
-    "search r/ComEd 'electric bill': /posts/search {'subreddit': 'ComEd', 'title': 'electric bill', 'after': '2026-09-29', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Timeout",
-    "search r/illinois 'electric bill': /posts/search {'subreddit': 'illinois', 'title': 'electric bill', 'after': '2026-09-29', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Time"
-   ]
-  },
   {
    "run": "2026-10-07",
    "threads_checked": 10,
@@ -1542,6 +1539,18 @@
     "search r/illinois 'comed': /posts/search {'subreddit': 'illinois', 'title': 'comed', 'after': '2026-11-28', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Timeout. May",
     "search r/illinois 'electric bill': /posts/search {'subreddit': 'illinois', 'title': 'electric bill', 'after': '2026-11-28', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Time",
     "fetch 1xo5al8: /posts/ids {'ids': '1xo5al8'}: 429 {\"data\":null,\"error\":\"Too many requests\"}"
+   ]
+  },
+  {
+   "run": "2026-12-06",
+   "threads_checked": 22,
+   "files": 1,
+   "errors": [
+    "search r/chicagoapartments 'comed': /posts/search {'subreddit': 'chicagoapartments', 'title': 'comed', 'after': '2026-11-29', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Tim",
+    "fetch 1xrhawv: /posts/ids {'ids': '1xrhawv'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
+    "fetch 1xsy20h: /posts/ids {'ids': '1xsy20h'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
+    "fetch 1xx5xsh: /posts/ids {'ids': '1xx5xsh'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
+    "fetch 1y0sxs2: /posts/ids {'ids': '1y0sxs2'}: 429 {\"data\":null,\"error\":\"Too many requests\"}"
    ]
   }
  ]
