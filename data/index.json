@@ -948,17 +948,6 @@
  ],
  "runs": [
   {
-   "run": "2026-10-07",
-   "threads_checked": 10,
-   "files": 1,
-   "errors": [
-    "search r/ChicagoSuburbs 'comed': /posts/search {'subreddit': 'ChicagoSuburbs', 'title': 'comed', 'after': '2026-09-30', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Timeou",
-    "search r/ChicagoSuburbs 'electric bill': /posts/search {'subreddit': 'ChicagoSuburbs', 'title': 'electric bill', 'after': '2026-09-30', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\"",
-    "search r/Naperville 'comed': /posts/search {'subreddit': 'Naperville', 'title': 'comed', 'after': '2026-09-30', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Timeout. M",
-    "search r/Naperville 'electric bill': /posts/search {'subreddit': 'Naperville', 'title': 'electric bill', 'after': '2026-09-30', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Ti"
-   ]
-  },
-  {
    "run": "2026-10-08",
    "threads_checked": 11,
    "files": 1,
@@ -1551,6 +1540,17 @@
     "fetch 1xsy20h: /posts/ids {'ids': '1xsy20h'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
     "fetch 1xx5xsh: /posts/ids {'ids': '1xx5xsh'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
     "fetch 1y0sxs2: /posts/ids {'ids': '1y0sxs2'}: 429 {\"data\":null,\"error\":\"Too many requests\"}"
+   ]
+  },
+  {
+   "run": "2026-12-08",
+   "threads_checked": 22,
+   "files": 0,
+   "errors": [
+    "search r/ChicagoSuburbs 'electric bill': /posts/search {'subreddit': 'ChicagoSuburbs', 'title': 'electric bill', 'after': '2026-12-01', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\"",
+    "search r/Naperville 'electric bill': /posts/search {'subreddit': 'Naperville', 'title': 'electric bill', 'after': '2026-12-01', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Ti",
+    "search r/ComEd 'comed': /posts/search {'subreddit': 'ComEd', 'title': 'comed', 'after': '2026-12-01', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Timeout. Maybe ",
+    "search r/ComEd 'electric bill': /posts/search {'subreddit': 'ComEd', 'title': 'electric bill', 'after': '2026-12-01', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Timeout"
    ]
   }
  ]
