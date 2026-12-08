@@ -948,15 +948,6 @@
  ],
  "runs": [
   {
-   "run": "2026-10-08",
-   "threads_checked": 11,
-   "files": 1,
-   "errors": [
-    "search r/illinois 'electric bill': /posts/search {'subreddit': 'illinois', 'title': 'electric bill', 'after': '2026-10-01', 'limit': 100, 'sort': 'desc'}: 522 <!DOCTYPE html>\n<!--[if lt",
-    "fetch 1wieal0: /posts/ids {'ids': '1wieal0'}: 422 {\"data\":null,\"error\":\"Timeout. Maybe slow down a bit\"}"
-   ]
-  },
-  {
    "run": "2026-10-09",
    "threads_checked": 11,
    "files": 0,
@@ -1551,6 +1542,15 @@
     "search r/Naperville 'electric bill': /posts/search {'subreddit': 'Naperville', 'title': 'electric bill', 'after': '2026-12-01', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Ti",
     "search r/ComEd 'comed': /posts/search {'subreddit': 'ComEd', 'title': 'comed', 'after': '2026-12-01', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Timeout. Maybe ",
     "search r/ComEd 'electric bill': /posts/search {'subreddit': 'ComEd', 'title': 'electric bill', 'after': '2026-12-01', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Timeout"
+   ]
+  },
+  {
+   "run": "2026-12-08",
+   "threads_checked": 22,
+   "files": 0,
+   "errors": [
+    "search r/chicago 'electric bill': /posts/search {'subreddit': 'chicago', 'title': 'electric bill', 'after': '2026-12-01', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Timeo",
+    "search r/chicagoapartments 'electric bill': /posts/search {'subreddit': 'chicagoapartments', 'title': 'electric bill', 'after': '2026-12-01', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"err"
    ]
   }
  ]
