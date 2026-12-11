@@ -953,31 +953,18 @@
    "new_thread": true,
    "comments": 0,
    "fresh": true
+  },
+  {
+   "file": "data/runs/2026-12-11/1yhw0lt.json",
+   "run": "2026-12-11",
+   "thread_id": "1yhw0lt",
+   "title": "ComEd Permission to Operate",
+   "new_thread": true,
+   "comments": 10,
+   "fresh": true
   }
  ],
  "runs": [
-  {
-   "run": "2026-10-10",
-   "threads_checked": 11,
-   "files": 0,
-   "errors": [
-    "search r/ChicagoSuburbs 'comed': /posts/search {'subreddit': 'ChicagoSuburbs', 'title': 'comed', 'after': '2026-10-03', 'limit': 100, 'sort': 'desc'}: 522 <!DOCTYPE html>\n<!--[if lt I",
-    "search r/ChicagoSuburbs 'electric bill': /posts/search {'subreddit': 'ChicagoSuburbs', 'title': 'electric bill', 'after': '2026-10-03', 'limit': 100, 'sort': 'desc'}: 522 <!DOCTYPE html>\n<!--",
-    "search r/AskChicago 'comed': /posts/search {'subreddit': 'AskChicago', 'title': 'comed', 'after': '2026-10-03', 'limit': 100, 'sort': 'desc'}: 522 <!DOCTYPE html>\n<!--[if lt IE 7]",
-    "search r/AskChicago 'electric bill': /posts/search {'subreddit': 'AskChicago', 'title': 'electric bill', 'after': '2026-10-03', 'limit': 100, 'sort': 'desc'}: 522 <!DOCTYPE html>\n<!--[if ",
-    "search r/chicago 'comed': /posts/search {'subreddit': 'chicago', 'title': 'comed', 'after': '2026-10-03', 'limit': 100, 'sort': 'desc'}: 522 <!DOCTYPE html>\n<!--[if lt IE 7]> <",
-    "search r/chicago 'electric bill': /posts/search {'subreddit': 'chicago', 'title': 'electric bill', 'after': '2026-10-03', 'limit': 100, 'sort': 'desc'}: 522 <!DOCTYPE html>\n<!--[if lt ",
-    "search r/chicagoapartments 'comed': /posts/search {'subreddit': 'chicagoapartments', 'title': 'comed', 'after': '2026-10-03', 'limit': 100, 'sort': 'desc'}: 522 <!DOCTYPE html>\n<!--[if l",
-    "search r/chicagoapartments 'electric bill': /posts/search {'subreddit': 'chicagoapartments', 'title': 'electric bill', 'after': '2026-10-03', 'limit': 100, 'sort': 'desc'}: 521 <!DOCTYPE html>\n<",
-    "search r/evanston 'comed': /posts/search {'subreddit': 'evanston', 'title': 'comed', 'after': '2026-10-03', 'limit': 100, 'sort': 'desc'}: 522 <!DOCTYPE html>\n<!--[if lt IE 7]> ",
-    "search r/evanston 'electric bill': /posts/search {'subreddit': 'evanston', 'title': 'electric bill', 'after': '2026-10-03', 'limit': 100, 'sort': 'desc'}: 521 <!DOCTYPE html>\n<!--[if lt",
-    "search r/oakpark 'comed': /posts/search {'subreddit': 'oakpark', 'title': 'comed', 'after': '2026-10-03', 'limit': 100, 'sort': 'desc'}: 521 <!DOCTYPE html>\n<!--[if lt IE 7]> <",
-    "search r/oakpark 'electric bill': /posts/search {'subreddit': 'oakpark', 'title': 'electric bill', 'after': '2026-10-03', 'limit': 100, 'sort': 'desc'}: 521 <!DOCTYPE html>\n<!--[if lt ",
-    "search r/Naperville 'comed': /posts/search {'subreddit': 'Naperville', 'title': 'comed', 'after': '2026-10-03', 'limit': 100, 'sort': 'desc'}: 521 <!DOCTYPE html>\n<!--[if lt IE 7]",
-    "search r/Naperville 'electric bill': /posts/search {'subreddit': 'Naperville', 'title': 'electric bill', 'after': '2026-10-03', 'limit': 100, 'sort': 'desc'}: 521 <!DOCTYPE html>\n<!--[if ",
-    "fetch 1wxx3v8: /posts/ids {'ids': '1wxx3v8'}: 525 <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html "
-   ]
-  },
   {
    "run": "2026-10-11",
    "threads_checked": 12,
@@ -1534,6 +1521,15 @@
     "search r/AskChicago 'electric bill': /posts/search {'subreddit': 'AskChicago', 'title': 'electric bill', 'after': '2026-12-03', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Ti",
     "search r/oakpark 'comed': /posts/search {'subreddit': 'oakpark', 'title': 'comed', 'after': '2026-12-03', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Timeout. Mayb",
     "search r/oakpark 'electric bill': /posts/search {'subreddit': 'oakpark', 'title': 'electric bill', 'after': '2026-12-03', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Timeo"
+   ]
+  },
+  {
+   "run": "2026-12-11",
+   "threads_checked": 22,
+   "files": 1,
+   "errors": [
+    "search r/AskChicago 'comed': /posts/search {'subreddit': 'AskChicago', 'title': 'comed', 'after': '2026-12-04', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Timeout. M",
+    "search r/oakpark 'comed': /posts/search {'subreddit': 'oakpark', 'title': 'comed', 'after': '2026-12-04', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Timeout. Mayb"
    ]
   }
  ]

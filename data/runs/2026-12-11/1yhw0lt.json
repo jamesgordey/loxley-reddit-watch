@@ -1,0 +1,110 @@
+{
+ "thread": {
+  "id": "1yhw0lt",
+  "title": "ComEd Permission to Operate",
+  "subreddit": "ChicagoSuburbs",
+  "author": "timmadel",
+  "date": "2026-12-10",
+  "age_days": 0.3,
+  "score": 0,
+  "num_comments": 10,
+  "closed": false,
+  "flair": "",
+  "selftext": "Had some battery backup installed for my solar panels over two months ago and have yet to receive permission to operate from Comed.  Anyone have any experience and can give me an idea of how long it might take?  Right now I am only utilizing about 20% capacity of the batteries....",
+  "link": "https://www.reddit.com/r/ChicagoSuburbs/comments/1yhw0lt/comed_permission_to_operate/"
+ },
+ "new_thread": true,
+ "new_comment_count": 10,
+ "comments": [
+  {
+   "id": "19txqd0vpojls",
+   "author": "No-Phrase-4692",
+   "date": "2026-12-11",
+   "score": 4,
+   "is_op": false,
+   "body": "Why would you need permission to operate on your own property? On what planet have we given up all our rights?",
+   "link": "https://www.reddit.com/r/ChicagoSuburbs/comments/1yhw0lt/comed_permission_to_operate/19txqd0vpojls/"
+  },
+  {
+   "id": "19txqor13o090",
+   "author": "2matisse22",
+   "date": "2026-12-11",
+   "score": 3,
+   "is_op": false,
+   "body": "If they set it up without ComEd, then they wouldn't need permission. They are most likely on the grid-which is run by ComEd.",
+   "link": "https://www.reddit.com/r/ChicagoSuburbs/comments/1yhw0lt/comed_permission_to_operate/19txqor13o090/"
+  },
+  {
+   "id": "19txxmeky8211",
+   "author": "No-Phrase-4692",
+   "date": "2026-12-11",
+   "score": 1,
+   "is_op": false,
+   "body": "Why would I want to do that?",
+   "link": "https://www.reddit.com/r/ChicagoSuburbs/comments/1yhw0lt/comed_permission_to_operate/19txxmeky8211/"
+  },
+  {
+   "id": "19txsfzuvt0ed",
+   "author": "TezlaCoil",
+   "date": "2026-12-11",
+   "score": 0,
+   "is_op": false,
+   "body": "Permission to Operate (PtO) would generally apply to sites that can feed energy back into the grid, and OP has solar, which almost certainly means OP has a generation agreement in place with ComEd for some level of net metering.\n\nAny substantial change to the setup, including storage, changes the amount of energy OP could send to the grid and this requires review or else risks ComEd throwing out whatever net metering agreement is in place. If OP has full retail net metering, ignoring PtO would be Rather Bad.\n\nIf you don't generate for the grid or otherwise plan to use batteries to buy low and sell high, PtO shouldn't matter for you.",
+   "link": "https://www.reddit.com/r/ChicagoSuburbs/comments/1yhw0lt/comed_permission_to_operate/19txsfzuvt0ed/"
+  },
+  {
+   "id": "19txwc4199hkw",
+   "author": "Loud_Efficiency6671",
+   "date": "2026-12-11",
+   "score": 0,
+   "is_op": false,
+   "body": "Because the PTO enables you to send power TO the grid.   Using comeds infrastructure.  Not  \nYours",
+   "link": "https://www.reddit.com/r/ChicagoSuburbs/comments/1yhw0lt/comed_permission_to_operate/19txwc4199hkw/"
+  },
+  {
+   "id": "19txpbd4mwshs",
+   "author": "asten77",
+   "date": "2026-12-11",
+   "score": 2,
+   "is_op": false,
+   "body": "Quite a while in my case.  About 5 months, with at least a few weeks of that on my installer.",
+   "link": "https://www.reddit.com/r/ChicagoSuburbs/comments/1yhw0lt/comed_permission_to_operate/19txpbd4mwshs/"
+  },
+  {
+   "id": "19txs1q0o8wg3",
+   "author": "thewinberry713",
+   "date": "2026-12-11",
+   "score": 1,
+   "is_op": false,
+   "body": "My neighbor as well.",
+   "link": "https://www.reddit.com/r/ChicagoSuburbs/comments/1yhw0lt/comed_permission_to_operate/19txs1q0o8wg3/"
+  },
+  {
+   "id": "19txn0owxhmps",
+   "author": "O-parker",
+   "date": "2026-12-10",
+   "score": 0,
+   "is_op": false,
+   "body": "I\u2019d ask the installer what kind of experience they\u2019ve seen",
+   "link": "https://www.reddit.com/r/ChicagoSuburbs/comments/1yhw0lt/comed_permission_to_operate/19txn0owxhmps/"
+  },
+  {
+   "id": "19txs4019z4g0",
+   "author": "asten77",
+   "date": "2026-12-11",
+   "score": 0,
+   "is_op": false,
+   "body": "PTO is for connecting into the grid.  If you're wholly standalone, no need",
+   "link": "https://www.reddit.com/r/ChicagoSuburbs/comments/1yhw0lt/comed_permission_to_operate/19txs4019z4g0/"
+  },
+  {
+   "id": "19txxrk0x3l1h",
+   "author": "Loud_Efficiency6671",
+   "date": "2026-12-11",
+   "score": 0,
+   "is_op": false,
+   "body": "Go off grid then. No PTO required",
+   "link": "https://www.reddit.com/r/ChicagoSuburbs/comments/1yhw0lt/comed_permission_to_operate/19txxrk0x3l1h/"
+  }
+ ]
+}
