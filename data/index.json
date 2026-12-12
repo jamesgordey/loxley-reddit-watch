@@ -962,18 +962,27 @@
    "new_thread": true,
    "comments": 10,
    "fresh": true
+  },
+  {
+   "file": "data/runs/2026-12-12/1yhw0lt.json",
+   "run": "2026-12-12",
+   "thread_id": "1yhw0lt",
+   "title": "ComEd Permission to Operate",
+   "new_thread": false,
+   "comments": 7,
+   "fresh": true
+  },
+  {
+   "file": "data/runs/2026-12-12/1yivq82.json",
+   "run": "2026-12-12",
+   "thread_id": "1yivq82",
+   "title": "ComEd Tesla owners: Do you know what time your car actually starts charging?",
+   "new_thread": true,
+   "comments": 0,
+   "fresh": true
   }
  ],
  "runs": [
-  {
-   "run": "2026-10-11",
-   "threads_checked": 12,
-   "files": 0,
-   "errors": [
-    "fetch 1wxx3v8: /posts/ids {'ids': '1wxx3v8'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
-    "fetch 1x24ieu: /posts/ids {'ids': '1x24ieu'}: 429 {\"data\":null,\"error\":\"Too many requests\"}"
-   ]
-  },
   {
    "run": "2026-10-12",
    "threads_checked": 12,
@@ -1531,6 +1540,12 @@
     "search r/AskChicago 'comed': /posts/search {'subreddit': 'AskChicago', 'title': 'comed', 'after': '2026-12-04', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Timeout. M",
     "search r/oakpark 'comed': /posts/search {'subreddit': 'oakpark', 'title': 'comed', 'after': '2026-12-04', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Timeout. Mayb"
    ]
+  },
+  {
+   "run": "2026-12-12",
+   "threads_checked": 22,
+   "files": 2,
+   "errors": []
   }
  ]
 }
