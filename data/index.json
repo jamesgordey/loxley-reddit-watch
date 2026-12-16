@@ -984,19 +984,6 @@
  ],
  "runs": [
   {
-   "run": "2026-10-16",
-   "threads_checked": 15,
-   "files": 1,
-   "errors": [
-    "search r/chicagoapartments 'electric bill': /posts/search {'subreddit': 'chicagoapartments', 'title': 'electric bill', 'after': '2026-10-09', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"err",
-    "search r/oakpark 'electric bill': /posts/search {'subreddit': 'oakpark', 'title': 'electric bill', 'after': '2026-10-09', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Timeo",
-    "search r/ComEd 'comed': /posts/search {'subreddit': 'ComEd', 'title': 'comed', 'after': '2026-10-09', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Timeout. Maybe ",
-    "fetch 1wieal0: /posts/ids {'ids': '1wieal0'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
-    "fetch 1wssf9z: /posts/ids {'ids': '1wssf9z'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
-    "fetch 1wwslrz: /posts/ids {'ids': '1wwslrz'}: 429 {\"data\":null,\"error\":\"Too many requests\"}"
-   ]
-  },
-  {
    "run": "2026-10-17",
    "threads_checked": 15,
    "files": 1,
@@ -1578,6 +1565,38 @@
     "fetch 1yhw0lt: /posts/ids {'ids': '1yhw0lt'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
     "fetch 1yletvp: /posts/ids {'ids': '1yletvp'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
     "fetch 1ylppb0: /posts/ids {'ids': '1ylppb0'}: 429 {\"data\":null,\"error\":\"Too many requests\"}"
+   ]
+  },
+  {
+   "run": "2026-12-16",
+   "threads_checked": 19,
+   "files": 0,
+   "errors": [
+    "search r/AskChicago 'comed': /posts/search {'subreddit': 'AskChicago', 'title': 'comed', 'after': '2026-12-09', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Timeout. M",
+    "search r/chicago 'electric bill': /posts/search {'subreddit': 'chicago', 'title': 'electric bill', 'after': '2026-12-09', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Timeo",
+    "search r/chicagoapartments 'comed': /posts/search {'subreddit': 'chicagoapartments', 'title': 'comed', 'after': '2026-12-09', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Tim",
+    "search r/chicagoapartments 'electric bill': /posts/search {'subreddit': 'chicagoapartments', 'title': 'electric bill', 'after': '2026-12-09', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"err",
+    "search r/evanston 'comed': /posts/search {'subreddit': 'evanston', 'title': 'comed', 'after': '2026-12-09', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Timeout. May",
+    "search r/evanston 'electric bill': /posts/search {'subreddit': 'evanston', 'title': 'electric bill', 'after': '2026-12-09', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Time",
+    "search r/oakpark 'comed': /posts/search {'subreddit': 'oakpark', 'title': 'comed', 'after': '2026-12-09', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Timeout. Mayb",
+    "search r/oakpark 'electric bill': /posts/search {'subreddit': 'oakpark', 'title': 'electric bill', 'after': '2026-12-09', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Timeo",
+    "search r/Naperville 'comed': /posts/search {'subreddit': 'Naperville', 'title': 'comed', 'after': '2026-12-09', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Timeout. M",
+    "search r/Naperville 'electric bill': /posts/search {'subreddit': 'Naperville', 'title': 'electric bill', 'after': '2026-12-09', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Ti",
+    "search r/ComEd 'comed': /posts/search {'subreddit': 'ComEd', 'title': 'comed', 'after': '2026-12-09', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Timeout. Maybe ",
+    "search r/ComEd 'electric bill': /posts/search {'subreddit': 'ComEd', 'title': 'electric bill', 'after': '2026-12-09', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Timeout",
+    "search r/illinois 'electric bill': /posts/search {'subreddit': 'illinois', 'title': 'electric bill', 'after': '2026-12-09', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Time",
+    "fetch 1y0sxs2: /posts/ids {'ids': '1y0sxs2'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
+    "fetch 1y117qf: /posts/ids {'ids': '1y117qf'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
+    "fetch 1y14e1t: /posts/ids {'ids': '1y14e1t'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
+    "fetch 1y3k1o3: /posts/ids {'ids': '1y3k1o3'}: 422 {\"data\":null,\"error\":\"Timeout. Maybe slow down a bit\"}",
+    "fetch 1y3k9ii: /posts/ids {'ids': '1y3k9ii'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
+    "fetch 1y8xssw: /posts/ids {'ids': '1y8xssw'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
+    "fetch 1y92h85: /posts/ids {'ids': '1y92h85'}: 422 {\"data\":null,\"error\":\"Timeout. Maybe slow down a bit\"}",
+    "fetch 1ybeqdp: /posts/ids {'ids': '1ybeqdp'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
+    "fetch 1ybeshz: /posts/ids {'ids': '1ybeshz'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
+    "fetch 1yeiy2w: /posts/ids {'ids': '1yeiy2w'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
+    "fetch 1yivq82: /posts/ids {'ids': '1yivq82'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
+    "fetch 1ymee1m: /posts/ids {'ids': '1ymee1m'}: 429 {\"data\":null,\"error\":\"Too many requests\"}"
    ]
   }
  ]
