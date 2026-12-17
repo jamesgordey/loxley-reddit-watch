@@ -980,20 +980,27 @@
    "new_thread": true,
    "comments": 0,
    "fresh": true
+  },
+  {
+   "file": "data/runs/2026-12-17/1yletvp.json",
+   "run": "2026-12-17",
+   "thread_id": "1yletvp",
+   "title": "Scam - \"Power company employees\" trying to sign you up for energy credits",
+   "new_thread": true,
+   "comments": 16,
+   "fresh": true
+  },
+  {
+   "file": "data/runs/2026-12-17/1ymee1m.json",
+   "run": "2026-12-17",
+   "thread_id": "1ymee1m",
+   "title": "Illinois Commerce Commission rejects controversial ComEd substation plan on North Side: alderman",
+   "new_thread": true,
+   "comments": 24,
+   "fresh": true
   }
  ],
  "runs": [
-  {
-   "run": "2026-10-17",
-   "threads_checked": 15,
-   "files": 1,
-   "errors": [
-    "search r/ChicagoSuburbs 'comed': /posts/search {'subreddit': 'ChicagoSuburbs', 'title': 'comed', 'after': '2026-10-10', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Timeou",
-    "search r/AskChicago 'electric bill': /posts/search {'subreddit': 'AskChicago', 'title': 'electric bill', 'after': '2026-10-10', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Ti",
-    "search r/chicago 'comed': /posts/search {'subreddit': 'chicago', 'title': 'comed', 'after': '2026-10-10', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Timeout. Mayb",
-    "search r/chicagoapartments 'comed': /posts/search {'subreddit': 'chicagoapartments', 'title': 'comed', 'after': '2026-10-10', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Tim"
-   ]
-  },
   {
    "run": "2026-10-18",
    "threads_checked": 14,
@@ -1597,6 +1604,28 @@
     "fetch 1yeiy2w: /posts/ids {'ids': '1yeiy2w'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
     "fetch 1yivq82: /posts/ids {'ids': '1yivq82'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
     "fetch 1ymee1m: /posts/ids {'ids': '1ymee1m'}: 429 {\"data\":null,\"error\":\"Too many requests\"}"
+   ]
+  },
+  {
+   "run": "2026-12-17",
+   "threads_checked": 21,
+   "files": 2,
+   "errors": [
+    "search r/AskChicago 'comed': /posts/search {'subreddit': 'AskChicago', 'title': 'comed', 'after': '2026-12-10', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Timeout. M",
+    "search r/AskChicago 'electric bill': /posts/search {'subreddit': 'AskChicago', 'title': 'electric bill', 'after': '2026-12-10', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Ti",
+    "search r/evanston 'comed': /posts/search {'subreddit': 'evanston', 'title': 'comed', 'after': '2026-12-10', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Timeout. May",
+    "search r/oakpark 'comed': /posts/search {'subreddit': 'oakpark', 'title': 'comed', 'after': '2026-12-10', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Timeout. Mayb",
+    "search r/oakpark 'electric bill': /posts/search {'subreddit': 'oakpark', 'title': 'electric bill', 'after': '2026-12-10', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Timeo",
+    "fetch 1y0sxs2: /posts/ids {'ids': '1y0sxs2'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
+    "fetch 1y0szpu: /posts/ids {'ids': '1y0szpu'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
+    "fetch 1y117qf: /posts/ids {'ids': '1y117qf'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
+    "fetch 1y14e1t: /posts/ids {'ids': '1y14e1t'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
+    "fetch 1y3k9ii: /posts/ids {'ids': '1y3k9ii'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
+    "fetch 1y8xssw: /posts/ids {'ids': '1y8xssw'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
+    "fetch 1ybeqdp: /posts/ids {'ids': '1ybeqdp'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
+    "fetch 1ygprfb: /posts/ids {'ids': '1ygprfb'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
+    "fetch 1yhw0lt: /posts/ids {'ids': '1yhw0lt'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
+    "fetch 1ylppb0: /posts/ids {'ids': '1ylppb0'}: 429 {\"data\":null,\"error\":\"Too many requests\"}"
    ]
   }
  ]
