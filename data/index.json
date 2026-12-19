@@ -1002,16 +1002,6 @@
  ],
  "runs": [
   {
-   "run": "2026-10-19",
-   "threads_checked": 14,
-   "files": 0,
-   "errors": [
-    "search r/AskChicago 'comed': /posts/search {'subreddit': 'AskChicago', 'title': 'comed', 'after': '2026-10-12', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Timeout. M",
-    "search r/chicago 'comed': /posts/search {'subreddit': 'chicago', 'title': 'comed', 'after': '2026-10-12', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Timeout. Mayb",
-    "search r/ComEd 'electric bill': /posts/search {'subreddit': 'ComEd', 'title': 'electric bill', 'after': '2026-10-12', 'limit': 100, 'sort': 'desc'}: ('Connection aborted.', RemoteDis"
-   ]
-  },
-  {
    "run": "2026-10-20",
    "threads_checked": 16,
    "files": 2,
@@ -1638,6 +1628,23 @@
     "fetch 1yivq82: /posts/ids {'ids': '1yivq82'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
     "fetch 1ylppb0: /posts/ids {'ids': '1ylppb0'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
     "fetch 1ymee1m: /posts/ids {'ids': '1ymee1m'}: 422 {\"data\":null,\"error\":\"Timeout. Maybe slow down a bit\"}"
+   ]
+  },
+  {
+   "run": "2026-12-19",
+   "threads_checked": 20,
+   "files": 0,
+   "errors": [
+    "search r/ChicagoSuburbs 'comed': /posts/search {'subreddit': 'ChicagoSuburbs', 'title': 'comed', 'after': '2026-12-12', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Timeou",
+    "search r/AskChicago 'electric bill': /posts/search {'subreddit': 'AskChicago', 'title': 'electric bill', 'after': '2026-12-12', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Ti",
+    "search r/oakpark 'comed': /posts/search {'subreddit': 'oakpark', 'title': 'comed', 'after': '2026-12-12', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Timeout. Mayb",
+    "search r/Naperville 'electric bill': /posts/search {'subreddit': 'Naperville', 'title': 'electric bill', 'after': '2026-12-12', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Ti",
+    "fetch 1y117qf: /posts/ids {'ids': '1y117qf'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
+    "fetch 1y2ab7m: /posts/ids {'ids': '1y2ab7m'}: 422 {\"data\":null,\"error\":\"Timeout. Maybe slow down a bit\"}",
+    "fetch 1y92h85: /posts/ids {'ids': '1y92h85'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
+    "fetch 1ybeqdp: /posts/ids {'ids': '1ybeqdp'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
+    "fetch 1yletvp: /posts/ids {'ids': '1yletvp'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
+    "fetch 1ylppb0: /posts/ids {'ids': '1ylppb0'}: 422 {\"data\":null,\"error\":\"Timeout. Maybe slow down a bit\"}"
    ]
   }
  ]
