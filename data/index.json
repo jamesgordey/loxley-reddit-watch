@@ -1002,15 +1002,6 @@
  ],
  "runs": [
   {
-   "run": "2026-10-20",
-   "threads_checked": 16,
-   "files": 2,
-   "errors": [
-    "search r/oakpark 'comed': /posts/search {'subreddit': 'oakpark', 'title': 'comed', 'after': '2026-10-13', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Timeout. Mayb",
-    "search r/Naperville 'electric bill': /posts/search {'subreddit': 'Naperville', 'title': 'electric bill', 'after': '2026-10-13', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Ti"
-   ]
-  },
-  {
    "run": "2026-10-21",
    "threads_checked": 16,
    "files": 0,
@@ -1645,6 +1636,25 @@
     "fetch 1ybeqdp: /posts/ids {'ids': '1ybeqdp'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
     "fetch 1yletvp: /posts/ids {'ids': '1yletvp'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
     "fetch 1ylppb0: /posts/ids {'ids': '1ylppb0'}: 422 {\"data\":null,\"error\":\"Timeout. Maybe slow down a bit\"}"
+   ]
+  },
+  {
+   "run": "2026-12-20",
+   "threads_checked": 19,
+   "files": 0,
+   "errors": [
+    "search r/chicagoapartments 'comed': /posts/search {'subreddit': 'chicagoapartments', 'title': 'comed', 'after': '2026-12-13', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Tim",
+    "search r/oakpark 'electric bill': /posts/search {'subreddit': 'oakpark', 'title': 'electric bill', 'after': '2026-12-13', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Timeo",
+    "search r/Naperville 'comed': /posts/search {'subreddit': 'Naperville', 'title': 'comed', 'after': '2026-12-13', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Timeout. M",
+    "search r/illinois 'electric bill': /posts/search {'subreddit': 'illinois', 'title': 'electric bill', 'after': '2026-12-13', 'limit': 100, 'sort': 'desc'}: 422 {\"data\":null,\"error\":\"Time",
+    "fetch 1y117qf: /posts/ids {'ids': '1y117qf'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
+    "fetch 1y3k1o3: /posts/ids {'ids': '1y3k1o3'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
+    "fetch 1y8xssw: /posts/ids {'ids': '1y8xssw'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
+    "fetch 1ybemge: /posts/ids {'ids': '1ybemge'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
+    "fetch 1yeiy2w: /posts/ids {'ids': '1yeiy2w'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
+    "fetch 1yivq82: /posts/ids {'ids': '1yivq82'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
+    "fetch 1yletvp: /posts/ids {'ids': '1yletvp'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
+    "fetch 1ymee1m: /posts/ids {'ids': '1ymee1m'}: 429 {\"data\":null,\"error\":\"Too many requests\"}"
    ]
   }
  ]
