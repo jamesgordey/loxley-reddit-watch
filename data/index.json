@@ -1002,18 +1002,6 @@
  ],
  "runs": [
   {
-   "run": "2026-10-26",
-   "threads_checked": 17,
-   "files": 1,
-   "errors": [
-    "fetch 1wtnu7i: /posts/ids {'ids': '1wtnu7i'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
-    "fetch 1wwpmky: /posts/ids {'ids': '1wwpmky'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
-    "fetch 1wwslrz: /posts/ids {'ids': '1wwslrz'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
-    "fetch 1wxx3v8: /posts/ids {'ids': '1wxx3v8'}: 429 {\"data\":null,\"error\":\"Too many requests\"}",
-    "fetch 1wyfnvc: /posts/ids {'ids': '1wyfnvc'}: 429 {\"data\":null,\"error\":\"Too many requests\"}"
-   ]
-  },
-  {
    "run": "2026-10-27",
    "threads_checked": 17,
    "files": 0,
@@ -1801,6 +1789,43 @@
     "fetch 1yivq82: /posts/ids {'ids': '1yivq82'}: Exceeded 30 redirects.",
     "fetch 1yletvp: /posts/ids {'ids': '1yletvp'}: Exceeded 30 redirects.",
     "fetch 1ymee1m: /posts/ids {'ids': '1ymee1m'}: Exceeded 30 redirects."
+   ]
+  },
+  {
+   "run": "2026-12-26",
+   "threads_checked": 12,
+   "files": 0,
+   "errors": [
+    "search r/ChicagoSuburbs 'comed': /posts/search {'subreddit': 'ChicagoSuburbs', 'title': 'comed', 'after': '2026-12-19', 'limit': 100, 'sort': 'desc'}: 500 {\"data\": null, \"error\": \"Tec",
+    "search r/ChicagoSuburbs 'electric bill': /posts/search {'subreddit': 'ChicagoSuburbs', 'title': 'electric bill', 'after': '2026-12-19', 'limit': 100, 'sort': 'desc'}: Exceeded 30 redirects.",
+    "search r/AskChicago 'comed': /posts/search {'subreddit': 'AskChicago', 'title': 'comed', 'after': '2026-12-19', 'limit': 100, 'sort': 'desc'}: Exceeded 30 redirects.",
+    "search r/AskChicago 'electric bill': /posts/search {'subreddit': 'AskChicago', 'title': 'electric bill', 'after': '2026-12-19', 'limit': 100, 'sort': 'desc'}: Exceeded 30 redirects.",
+    "search r/chicago 'comed': /posts/search {'subreddit': 'chicago', 'title': 'comed', 'after': '2026-12-19', 'limit': 100, 'sort': 'desc'}: 500 {\"data\": null, \"error\": \"Technical ",
+    "search r/chicago 'electric bill': /posts/search {'subreddit': 'chicago', 'title': 'electric bill', 'after': '2026-12-19', 'limit': 100, 'sort': 'desc'}: Exceeded 30 redirects.",
+    "search r/chicagoapartments 'comed': /posts/search {'subreddit': 'chicagoapartments', 'title': 'comed', 'after': '2026-12-19', 'limit': 100, 'sort': 'desc'}: 500 {\"data\": null, \"error\": \"",
+    "search r/chicagoapartments 'electric bill': /posts/search {'subreddit': 'chicagoapartments', 'title': 'electric bill', 'after': '2026-12-19', 'limit': 100, 'sort': 'desc'}: 500 {\"data\": null, \"e",
+    "search r/evanston 'comed': /posts/search {'subreddit': 'evanston', 'title': 'comed', 'after': '2026-12-19', 'limit': 100, 'sort': 'desc'}: 500 {\"data\": null, \"error\": \"Technical",
+    "search r/evanston 'electric bill': /posts/search {'subreddit': 'evanston', 'title': 'electric bill', 'after': '2026-12-19', 'limit': 100, 'sort': 'desc'}: Exceeded 30 redirects.",
+    "search r/oakpark 'comed': /posts/search {'subreddit': 'oakpark', 'title': 'comed', 'after': '2026-12-19', 'limit': 100, 'sort': 'desc'}: Exceeded 30 redirects.",
+    "search r/oakpark 'electric bill': /posts/search {'subreddit': 'oakpark', 'title': 'electric bill', 'after': '2026-12-19', 'limit': 100, 'sort': 'desc'}: Exceeded 30 redirects.",
+    "search r/Naperville 'comed': /posts/search {'subreddit': 'Naperville', 'title': 'comed', 'after': '2026-12-19', 'limit': 100, 'sort': 'desc'}: 500 {\"data\": null, \"error\": \"Technic",
+    "search r/Naperville 'electric bill': /posts/search {'subreddit': 'Naperville', 'title': 'electric bill', 'after': '2026-12-19', 'limit': 100, 'sort': 'desc'}: Exceeded 30 redirects.",
+    "search r/ComEd 'comed': /posts/search {'subreddit': 'ComEd', 'title': 'comed', 'after': '2026-12-19', 'limit': 100, 'sort': 'desc'}: Exceeded 30 redirects.",
+    "search r/ComEd 'electric bill': /posts/search {'subreddit': 'ComEd', 'title': 'electric bill', 'after': '2026-12-19', 'limit': 100, 'sort': 'desc'}: 500 {\"data\": null, \"error\": \"Tech",
+    "search r/illinois 'comed': /posts/search {'subreddit': 'illinois', 'title': 'comed', 'after': '2026-12-19', 'limit': 100, 'sort': 'desc'}: Exceeded 30 redirects.",
+    "search r/illinois 'electric bill': /posts/search {'subreddit': 'illinois', 'title': 'electric bill', 'after': '2026-12-19', 'limit': 100, 'sort': 'desc'}: Exceeded 30 redirects.",
+    "fetch 1y8w3lk: /posts/ids {'ids': '1y8w3lk'}: Exceeded 30 redirects.",
+    "fetch 1y8xssw: /posts/ids {'ids': '1y8xssw'}: Exceeded 30 redirects.",
+    "fetch 1y92h85: /posts/ids {'ids': '1y92h85'}: Exceeded 30 redirects.",
+    "fetch 1ybemge: /posts/ids {'ids': '1ybemge'}: Exceeded 30 redirects.",
+    "fetch 1ybeqdp: /posts/ids {'ids': '1ybeqdp'}: 500 {\"data\": null, \"error\": \"Technical difficulties\"}",
+    "fetch 1ybeshz: /posts/ids {'ids': '1ybeshz'}: Exceeded 30 redirects.",
+    "fetch 1yeiy2w: /posts/ids {'ids': '1yeiy2w'}: 500 {\"data\": null, \"error\": \"Technical difficulties\"}",
+    "fetch 1ygprfb: /posts/ids {'ids': '1ygprfb'}: 500 {\"data\": null, \"error\": \"Technical difficulties\"}",
+    "fetch 1yhw0lt: /posts/ids {'ids': '1yhw0lt'}: Exceeded 30 redirects.",
+    "fetch 1yivq82: /posts/ids {'ids': '1yivq82'}: Exceeded 30 redirects.",
+    "fetch 1yletvp: /posts/ids {'ids': '1yletvp'}: Exceeded 30 redirects.",
+    "fetch 1ymee1m: /posts/ids {'ids': '1ymee1m'}: 500 {\"data\": null, \"error\": \"Technical difficulties\"}"
    ]
   }
  ]
